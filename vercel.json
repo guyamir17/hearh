@@ -1,0 +1,138 @@
+{
+ "cleanUrls": false,
+ "trailingSlash": false,
+ "redirects": [
+  {
+   "source": "/articles",
+   "destination": "https://www.bechol.co.il/articles",
+   "permanent": true
+  },
+  {
+   "source": "/articles/:path*",
+   "destination": "https://www.bechol.co.il/articles/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/category",
+   "destination": "https://www.bechol.co.il/category",
+   "permanent": true
+  },
+  {
+   "source": "/category/:path*",
+   "destination": "https://www.bechol.co.il/category/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/shop",
+   "destination": "https://www.bechol.co.il/shop",
+   "permanent": true
+  },
+  {
+   "source": "/shop/:path*",
+   "destination": "https://www.bechol.co.il/shop/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/year",
+   "destination": "https://www.bechol.co.il/year",
+   "permanent": true
+  },
+  {
+   "source": "/year/:path*",
+   "destination": "https://www.bechol.co.il/year/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/dvar-torah",
+   "destination": "https://www.bechol.co.il/dvar-torah",
+   "permanent": true
+  },
+  {
+   "source": "/dvar-torah/:path*",
+   "destination": "https://www.bechol.co.il/dvar-torah/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/search",
+   "destination": "https://www.bechol.co.il/search",
+   "permanent": true
+  },
+  {
+   "source": "/search/:path*",
+   "destination": "https://www.bechol.co.il/search/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/unsubscribe",
+   "destination": "https://www.bechol.co.il/unsubscribe",
+   "permanent": true
+  },
+  {
+   "source": "/unsubscribe/:path*",
+   "destination": "https://www.bechol.co.il/unsubscribe/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/privacy",
+   "destination": "https://www.bechol.co.il/privacy",
+   "permanent": true
+  },
+  {
+   "source": "/privacy/:path*",
+   "destination": "https://www.bechol.co.il/privacy/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/terms",
+   "destination": "https://www.bechol.co.il/terms",
+   "permanent": true
+  },
+  {
+   "source": "/terms/:path*",
+   "destination": "https://www.bechol.co.il/terms/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/accessibility",
+   "destination": "https://www.bechol.co.il/accessibility",
+   "permanent": true
+  },
+  {
+   "source": "/accessibility/:path*",
+   "destination": "https://www.bechol.co.il/accessibility/:path*",
+   "permanent": true
+  },
+  {
+   "source": "/about",
+   "destination": "/about.html",
+   "permanent": true
+  },
+  {
+   "source": "/contact",
+   "destination": "/contact.html",
+   "permanent": true
+  },
+  {
+   "source": "/:path*",
+   "has": [
+    {
+     "type": "host",
+     "value": "hearh.co.il"
+    }
+   ],
+   "destination": "https://www.hearh.co.il/:path*",
+   "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(fonts|img|css)/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000"
+    }
+   ]
+  }
+ ]
+}
