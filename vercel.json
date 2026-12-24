@@ -122,6 +122,211 @@
    ],
    "destination": "https://www.hearh.co.il/:path*",
    "permanent": true
+  },
+  {
+   "source": "/halacha.html",
+   "destination": "/services/halacha.html",
+   "permanent": true
+  },
+  {
+   "source": "/emuna.html",
+   "destination": "/services/emuna.html",
+   "permanent": true
+  },
+  {
+   "source": "/shiurim-lesefer.html",
+   "destination": "/services/shiurim-lesefer.html",
+   "permanent": true
+  },
+  {
+   "source": "/sifrei-hantzacha.html",
+   "destination": "/services/sifrei-hantzacha.html",
+   "permanent": true
+  },
+  {
+   "source": "/kitvei-yad.html",
+   "destination": "/services/kitvei-yad.html",
+   "permanent": true
+  },
+  {
+   "source": "/alonim.html",
+   "destination": "/services/alonim.html",
+   "permanent": true
+  },
+  {
+   "source": "/imud.html",
+   "destination": "/services/imud.html",
+   "permanent": true
+  },
+  {
+   "source": "/hotzaa-laor.html",
+   "destination": "/services/hotzaa-laor.html",
+   "permanent": true
+  },
+  {
+   "source": "/hotzaa-atzmit-sefer-torani.html",
+   "destination": "/blog/hotzaa-atzmit-sefer-torani.html",
+   "permanent": true
+  },
+  {
+   "source": "/imud-sifrei-kodesh-beword.html",
+   "destination": "/blog/imud-sifrei-kodesh-beword.html",
+   "permanent": true
+  },
+  {
+   "source": "/sefer-zikaron-lenifter.html",
+   "destination": "/blog/sefer-zikaron-lenifter.html",
+   "permanent": true
+  },
+  {
+   "source": "/haskama-lasefer.html",
+   "destination": "/blog/haskama-lasefer.html",
+   "permanent": true
+  },
+  {
+   "source": "/kama-ole-lehotzi-sefer.html",
+   "destination": "/blog/kama-ole-lehotzi-sefer.html",
+   "permanent": true
+  },
+  {
+   "source": "/eich-motziim-sefer.html",
+   "destination": "/blog/eich-motziim-sefer.html",
+   "permanent": true
+  },
+  {
+   "source": "/shealot-leorech.html",
+   "destination": "/blog/shealot-leorech.html",
+   "permanent": true
+  },
+  {
+   "source": "/ai-o-orech.html",
+   "destination": "/blog/ai-o-orech.html",
+   "permanent": true
+  },
+  {
+   "source": "/mehaklata-ladaf.html",
+   "destination": "/blog/mehaklata-ladaf.html",
+   "permanent": true
+  },
+  {
+   "source": "/shemot-kodesh.html",
+   "destination": "/blog/shemot-kodesh.html",
+   "permanent": true
+  },
+  {
+   "source": "/kezohar-harakia.html",
+   "destination": "/portfolio/kezohar-harakia.html",
+   "permanent": true
+  },
+  {
+   "source": "/ruchi-asher-alecha.html",
+   "destination": "/portfolio/ruchi-asher-alecha.html",
+   "permanent": true
+  },
+  {
+   "source": "/vayeshvu-arim.html",
+   "destination": "/portfolio/vayeshvu-arim.html",
+   "permanent": true
+  },
+  {
+   "source": "/ahavat-hadassa.html",
+   "destination": "/portfolio/ahavat-hadassa.html",
+   "permanent": true
+  },
+  {
+   "source": "/bemishulei-elisha.html",
+   "destination": "/portfolio/bemishulei-elisha.html",
+   "permanent": true
+  },
+  {
+   "source": "/pninei-emuna.html",
+   "destination": "/portfolio/pninei-emuna.html",
+   "permanent": true
+  },
+  {
+   "source": "/orot-hanefesh.html",
+   "destination": "/portfolio/orot-hanefesh.html",
+   "permanent": true
+  },
+  {
+   "source": "/ani-bikashti.html",
+   "destination": "/portfolio/ani-bikashti.html",
+   "permanent": true
+  },
+  {
+   "source": "/lochamim-beemuna.html",
+   "destination": "/portfolio/lochamim-beemuna.html",
+   "permanent": true
+  },
+  {
+   "source": "/orot-hakodesh.html",
+   "destination": "/portfolio/orot-hakodesh.html",
+   "permanent": true
+  },
+  {
+   "source": "/shaar-hakavanot.html",
+   "destination": "/portfolio/shaar-hakavanot.html",
+   "permanent": true
+  },
+  {
+   "source": "/kuzari.html",
+   "destination": "/portfolio/kuzari.html",
+   "permanent": true
+  },
+  {
+   "source": "/pri-chaim.html",
+   "destination": "/portfolio/pri-chaim.html",
+   "permanent": true
+  },
+  {
+   "source": "/beikvot-rabeinu.html",
+   "destination": "/portfolio/beikvot-rabeinu.html",
+   "permanent": true
+  },
+  {
+   "source": "/divrei-torah-chozeh.html",
+   "destination": "/portfolio/divrei-torah-chozeh.html",
+   "permanent": true
+  },
+  {
+   "source": "/chaim-shel-agada.html",
+   "destination": "/portfolio/chaim-shel-agada.html",
+   "permanent": true
+  },
+  {
+   "source": "/earoch-shulchan.html",
+   "destination": "/portfolio/earoch-shulchan.html",
+   "permanent": true
+  },
+  {
+   "source": "/parasha-kehalacha.html",
+   "destination": "/portfolio/parasha-kehalacha.html",
+   "permanent": true
+  },
+  {
+   "source": "/hashkaa-kehilchata.html",
+   "destination": "/portfolio/hashkaa-kehilchata.html",
+   "permanent": true
+  },
+  {
+   "source": "/hashlem-ze-habinyan.html",
+   "destination": "/portfolio/hashlem-ze-habinyan.html",
+   "permanent": true
+  },
+  {
+   "source": "/tehila-ledavid.html",
+   "destination": "/portfolio/tehila-ledavid.html",
+   "permanent": true
+  },
+  {
+   "source": "/ruach-nachon.html",
+   "destination": "/portfolio/ruach-nachon.html",
+   "permanent": true
+  },
+  {
+   "source": "/kamti-beashmoret.html",
+   "destination": "/portfolio/kamti-beashmoret.html",
+   "permanent": true
   }
  ],
  "headers": [
